@@ -25,4 +25,5 @@ jobs:
           cache: maven
 
       - name: Build and Test
+        working-directory: ./EC-OnlineBookStore-main
         run: mvn clean verify
